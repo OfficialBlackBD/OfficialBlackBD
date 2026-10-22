@@ -28,7 +28,7 @@
 
 ### 🛡️ About Me
 
-* **Name:** Abdur Md (BlackBD)
+* **Name:** Abdur Rahman (BlackBD)
 * **Role:** Digital Security Educator & Developer
 * **Focus:** Telemetry, OSINT, Network Safety & Tooling
 * **Environment:** Kali Linux / NetHunter / Terminal Workflows
