@@ -50,11 +50,16 @@
 
 ---
 
-### 📊 Animated GitHub Analytics
+### 🐍 BlackBD Activity & Contribution Snake
 
 <div align="center">
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=OfficialBlackBD&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
-  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OfficialBlackBD&layout=compact&theme=tokyonight&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialBlackBD/OfficialBlackBD/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialBlackBD/OfficialBlackBD/output/github-contribution-grid-snake.svg" />
+    <img alt="BlackBD Contribution Snake" src="https://raw.githubusercontent.com/OfficialBlackBD/OfficialBlackBD/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+  <br /><br />
+  <img src="https://streak-stats.demolab.com/?user=OfficialBlackBD&theme=tokyonight&hide_border=true" alt="BlackBD Streak Stats" />
 </div>
 
 <br />
